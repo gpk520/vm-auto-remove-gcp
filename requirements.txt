@@ -1,0 +1,6 @@
+flask
+google-api-python-client
+google-cloud-monitoring
+google-cloud-logging
+gunicorn
+
