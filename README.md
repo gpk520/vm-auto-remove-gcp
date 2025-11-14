@@ -1,0 +1,1 @@
+# vm-auto-remove-gcp
